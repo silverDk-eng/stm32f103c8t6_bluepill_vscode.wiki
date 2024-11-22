@@ -15,6 +15,7 @@ SYSCLK signal, many other clocks are derived from configured divisors and enable
 < BluePill OSC IN (2 source available)>
 ![image](https://github.com/user-attachments/assets/9fb07131-e569-4fa0-b0ef-2f75ddee4735)
 
+![image](https://github.com/user-attachments/assets/f63c8541-4be4-4805-9a29-7a30167eb6ab)
 
 ![image](https://github.com/user-attachments/assets/47a7b0e3-ae32-4423-98c1-90ac6873dda3)
 
@@ -24,5 +25,9 @@ SYSCLK signal, many other clocks are derived from configured divisors and enable
 
 < Auto Resolve 로 해결 >
 ![image](https://github.com/user-attachments/assets/1d68774b-db0d-48b9-bcb7-865cc4373b71)
+
+< USB FS 설정 + CDC - Virtual Port Com >
+![image](https://github.com/user-attachments/assets/8ce60700-5499-4c29-a3b3-7c2f04d033af)
+![image](https://github.com/user-attachments/assets/b74ea01e-2bcb-4321-9591-d2260be43650)
 
 
