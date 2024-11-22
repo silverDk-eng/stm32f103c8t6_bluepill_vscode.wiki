@@ -11,3 +11,8 @@ Starting from SYSCLK, Figure 15-3 illustrates why this is called a clock tree. F
 SYSCLK signal, many other clocks are derived from configured divisors and enables.
 
 ![image](https://github.com/user-attachments/assets/9b9e4d90-9bf4-4d5d-ab5b-6e6d8bfc5ae1)
+
+< BluePill OSC IN (2 source available)>
+![image](https://github.com/user-attachments/assets/9fb07131-e569-4fa0-b0ef-2f75ddee4735)
+
+
