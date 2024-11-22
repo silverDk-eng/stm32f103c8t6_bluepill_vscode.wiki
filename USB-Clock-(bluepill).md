@@ -28,6 +28,7 @@ SYSCLK signal, many other clocks are derived from configured divisors and enable
 
 < USB FS 설정 + CDC - Virtual Port Com >
 ![image](https://github.com/user-attachments/assets/8ce60700-5499-4c29-a3b3-7c2f04d033af)
+![image](https://github.com/user-attachments/assets/d54de2e8-27e1-4b6f-bc5a-f0c670bccc89)
 ![image](https://github.com/user-attachments/assets/b74ea01e-2bcb-4321-9591-d2260be43650)
 
 
