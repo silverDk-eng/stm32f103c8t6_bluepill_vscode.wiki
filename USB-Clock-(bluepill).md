@@ -6,3 +6,8 @@ your choices are limited, as outlined in Table 15-5. The USB prescaler must be s
 the USBCLK is 48 MHz.
 
 ![image](https://github.com/user-attachments/assets/c62b2b2d-f6d1-4096-91d2-311cb0937e38)
+
+Starting from SYSCLK, Figure 15-3 illustrates why this is called a clock tree. From the
+SYSCLK signal, many other clocks are derived from configured divisors and enables.
+
+![image](https://github.com/user-attachments/assets/9b9e4d90-9bf4-4d5d-ab5b-6e6d8bfc5ae1)
