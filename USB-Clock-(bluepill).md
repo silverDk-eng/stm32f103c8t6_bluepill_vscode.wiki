@@ -19,3 +19,10 @@ SYSCLK signal, many other clocks are derived from configured divisors and enable
 ![image](https://github.com/user-attachments/assets/47a7b0e3-ae32-4423-98c1-90ac6873dda3)
 
 
+< Clock issue > 
+![image](https://github.com/user-attachments/assets/313f6cf2-8d84-4d3e-9e8b-1fceedfede9b)
+
+< Auto Resolve 로 해결 >
+![image](https://github.com/user-attachments/assets/1d68774b-db0d-48b9-bcb7-865cc4373b71)
+
+
