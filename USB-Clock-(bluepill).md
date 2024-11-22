@@ -16,3 +16,6 @@ SYSCLK signal, many other clocks are derived from configured divisors and enable
 ![image](https://github.com/user-attachments/assets/9fb07131-e569-4fa0-b0ef-2f75ddee4735)
 
 
+![image](https://github.com/user-attachments/assets/47a7b0e3-ae32-4423-98c1-90ac6873dda3)
+
+
