@@ -1,3 +1,9 @@
+https://wikidocs.net/160242
+-> 해당 웹페이지에서 USB CDC 적용함. 
+-> 좀 더 다른 방식으로 정확히 테스트 할 필요가 있다. 
+1. Beginning STM32 Developing with FreeRTOS 에서 libopenCM3 로 테스트를 해보고 싶은데. 
+2. User manual - STM32 USB-FS-Device development kit 데모로 테스트 하려면 어떻게 해야하지?
+
 ![image](https://github.com/user-attachments/assets/4a5c8430-044c-4b59-8c91-455bb4eae8b7)
 
 **SYSCLK and USB**
